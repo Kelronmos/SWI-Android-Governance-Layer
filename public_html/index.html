@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SWI Universal — Hostinger APK Installer &amp; WebCrypto Verifier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <div class="eyebrow">TRUSTS MOTION · SWI KERNEL + JOE · PROOF BEFORE POWER</div>
+        <h1>SWI Universal APK Installer &amp; WebCrypto Gate</h1>
+      </div>
+      <div class="badge-row">
+        <span id="webcryptoSupportBadge" class="badge badge-warn">WEBCRYPTO_CHECKING</span>
+        <span id="apkVerifyBadge" class="badge badge-neutral">NOT_VERIFIED_YET</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container grid-main">
+    <section class="card notice-banner">
+      <p>
+        <strong>Non-Negotiable Authority Spine:</strong>
+        <code>WEBCRYPTO_VERIFIED != PRODUCTION_AUTHORIZED</code> ·
+        <code>DOWNLOAD != TRUST</code> ·
+        <code>BOOT_COMPLETED != AUTHORIZED</code>.
+        Verifying hashes in your browser establishes byte integrity only; on Android, complete
+        <strong>Accept &rarr; Camera Verification</strong> before production operations.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>1. Hosted Android Package (<code>org.swi.universal</code>)</h2>
+        <span id="banStatusBadge" class="badge badge-neutral">BAN_CHECK_PENDING</span>
+      </div>
+
+      <dl class="facts">
+        <div><dt>Application ID</dt><dd id="factAppId" class="mono">Loading...</dd></div>
+        <div><dt>Version</dt><dd id="factVersion" class="mono">Loading...</dd></div>
+        <div><dt>Target Hardware</dt><dd id="factDevice" class="mono">Loading...</dd></div>
+        <div><dt>Package Size</dt><dd id="factSize" class="mono">Loading...</dd></div>
+        <div><dt>Expected SHA-256</dt><dd id="factSha256" class="mono wrap">Loading...</dd></div>
+        <div><dt>Expected SHA-512</dt><dd id="factSha512" class="mono wrap">Loading...</dd></div>
+        <div><dt>Min Allowed VersionCode</dt><dd id="factMinVer" class="mono">Loading...</dd></div>
+      </dl>
+
+      <div class="actions">
+        <button id="verifyHostedApkBtn" class="btn btn-primary" type="button">
+          Verify Hosted APK (WebCrypto SHA-256 &amp; SHA-512)
+        </button>
+        <a id="verifiedDownloadLink" class="btn btn-success is-disabled" href="downloads/swi-universal-latest.apk" download="swi-universal-latest.apk" aria-disabled="true">
+          Download Verified APK
+        </a>
+        <a class="btn btn-ghost" href="downloads/swi-universal-latest.apk" download="swi-universal-latest.apk">
+          Direct APK Link (Unverified)
+        </a>
+      </div>
+
+      <div class="status-box mono" id="hostedVerifyOutput">
+        Ready. Click "Verify Hosted APK" to stream the hosted APK in-browser, compute SHA-256 and SHA-512 via window.crypto.subtle, and enforce ban-list.json before unlocking verified download.
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2. Offline Local APK Checker &amp; Ban Gate</h2>
+        <span id="localApkBadge" class="badge badge-neutral">AWAITING_FILE</span>
+      </div>
+      <p class="muted">
+        Select any local <code>.apk</code> file on your phone or workstation. Files stay 100% inside your browser memory and are hashed locally using <code>crypto.subtle.digest</code>.
+      </p>
+      <div class="actions">
+        <label class="file-picker">
+          <span>Choose Local .apk File</span>
+          <input id="localApkInput" type="file" accept=".apk,application/vnd.android.package-archive">
+        </label>
+        <button id="testBanGateBtn" class="btn btn-warn" type="button">
+          Test Ban Gate (Revoked Fixture)
+        </button>
+      </div>
+      <div class="status-box mono" id="localVerifyOutput">
+        No local APK inspected yet.
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>3. Web Cryptography API Attestation &amp; AES-GCM Evidence Seal</h2>
+        <span id="cryptoLabBadge" class="badge badge-neutral">SUBTLE_CRYPTO</span>
+      </div>
+
+      <div class="subgrid">
+        <div class="subpanel">
+          <h3>ECDSA P-256 Attestation Sign &amp; Verify</h3>
+          <p class="muted">
+            Generates a browser-held ECDSA P-256 keypair, binds a nonced installation attestation to the verified APK digest, signs with SHA-256, and verifies the signature independently.
+          </p>
+          <div class="form-row">
+            <label for="operatorInput">Operator ID</label>
+            <input id="operatorInput" type="text" value="operator@trustsmotion" autocomplete="off">
+          </div>
+          <div class="form-row">
+            <label for="deviceInput">Target Device Label</label>
+            <input id="deviceInput" type="text" value="Samsung SM-A127F" autocomplete="off">
+          </div>
+          <div class="actions">
+            <button id="ecdsaSignBtn" class="btn btn-primary" type="button">Generate Keypair &amp; Sign</button>
+            <button id="ecdsaVerifyBtn" class="btn btn-secondary" type="button" disabled>Verify Signature</button>
+          </div>
+          <pre class="code-box" id="ecdsaOutput">No ECDSA P-256 attestation generated yet.</pre>
+        </div>
+
+        <div class="subpanel">
+          <h3>AES-256-GCM + PBKDF2 Sealed Evidence Bundle</h3>
+          <p class="muted">
+            Derives a 256-bit AES-GCM key from an ephemeral passphrase via PBKDF2 (100,000 SHA-256 iterations + random 16-byte salt) to seal and unseal JSON audit evidence locally.
+          </p>
+          <div class="form-row">
+            <label for="sealPassphrase">Ephemeral Passphrase (never leaves browser)</label>
+            <input id="sealPassphrase" type="password" placeholder="Enter passphrase (min 8 chars)" autocomplete="new-password">
+          </div>
+          <div class="actions">
+            <button id="aesSealBtn" class="btn btn-primary" type="button">Seal JSON (AES-256-GCM)</button>
+            <button id="aesUnsealBtn" class="btn btn-secondary" type="button" disabled>Unseal &amp; Verify</button>
+          </div>
+          <pre class="code-box" id="aesOutput">No sealed AES-GCM envelope generated yet.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>4. Android 13 Sideload Steps &amp; Hostinger Integrity Artifacts</h2>
+        <span class="badge badge-ok">HOSTINGER_READY</span>
+      </div>
+      <ol class="steps-list">
+        <li>Run <strong>Verify Hosted APK</strong> above and confirm status reads <code>VERIFIED_NOT_BANNED</code>.</li>
+        <li>Download <code>swi-universal-latest.apk</code> onto Android 13 (e.g. Samsung SM-A127F).</li>
+        <li>If prompted, tap <strong>Settings &rarr; Allow from this source</strong> ("Install unknown apps") for your browser, then tap <strong>Install</strong>.</li>
+        <li>Open <strong>SWI Universal</strong> &rarr; tap <strong>Enrolment &rarr; Accept &rarr; Cam Verify</strong> to unlock Camera Verification on-device.</li>
+        <li>Optional desktop signature verification: <code>apksigner verify --print-certs swi-universal-latest.apk</code></li>
+      </ol>
+      <div class="actions">
+        <a class="btn btn-ghost" href="swi-apk-manifest.json">swi-apk-manifest.json</a>
+        <a class="btn btn-ghost" href="ban-list.json">ban-list.json</a>
+        <a class="btn btn-ghost" href="SHA256SUMS.txt">SHA256SUMS.txt</a>
+        <button id="checkKelronmosBtn" class="btn btn-secondary" type="button">Check Kelronmos GitHub Public Repos</button>
+      </div>
+      <pre class="code-box" id="kelronmosOutput">Click "Check Kelronmos GitHub Public Repos" to inspect public GitHub metadata directly from your browser.</pre>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>SWI Universal Dashboard (<code>org.swi.universal</code>) · Hostinger <code>public_html</code> Package</span>
+    <span>All hashing, signing, and AES-GCM encryption runs locally via standard W3C Web Cryptography API.</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

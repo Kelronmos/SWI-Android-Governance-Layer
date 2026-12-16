@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SWI Universal</string>
+    <string name="brand_title">Trusts Motion / SWI</string>
+    <string name="channel_boot_summary_name">SWI Startup Diagnostics</string>
+    <string name="channel_boot_summary_desc">Low-interruption summary after Android startup diagnostic completion.</string>
+    <string name="channel_security_events_name">SWI Security Events</string>
+    <string name="channel_security_events_desc">Alerts for integrity failures, authority rejections, and revoked components.</string>
+    <string name="notif_ready_title">SWI startup diagnosis complete</string>
+    <string name="notif_ready_body">Required local checks completed. No production authorization is implied.</string>
+    <string name="notif_degraded_title">SWI startup diagnosis: attention required</string>
+    <string name="notif_degraded_body">One or more checks failed or a component is unavailable. Open SWI to inspect details.</string>
+    <string name="notif_unknown_title">SWI startup diagnosis incomplete</string>
+    <string name="notif_unknown_body">Verification could not establish all required conditions. Review the diagnostic report.</string>
+    <string name="notif_action_open_details">OPEN DIAGNOSTIC DETAILS</string>
+    <string name="qr_scan_back_cam">Back Cam: Scan QR</string>
+    <string name="qr_scan_front_cam">Front Cam: Face Check</string>
+    <string name="qr_cast_other_device">Cast to Display</string>
+    <string name="qr_share_connectivity">Share QR</string>
+    <string name="qr_print_label">Print QR</string>
+</resources>

@@ -1,0 +1,107 @@
+{
+  "schema": "swi.test-matrix.v1",
+  "generatedAtUtc": "2026-12-16T10:32:00Z",
+  "allowedStates": ["PASS", "FAIL", "PENDING", "UNKNOWN", "NOT_OBSERVABLE", "NOT_TESTED"],
+  "reproductionCommand": "./gradlew :app:testDebugUnitTest",
+  "tests": [
+    {
+      "testId": "NIST-REPRO-01",
+      "sequenceNumber": 1,
+      "title": "Clean Gradle Compile & Robolectric Runtime Identity Verification",
+      "category": "CLEAN_REBUILD_PROVENANCE",
+      "state": "PASS",
+      "expectedInvariant": "Clean build & test suite execute with applicationId=org.swi.universal and no hardcoded API keys.",
+      "observedOutput": "./gradlew :app:testDebugUnitTest PASSED (23 tests); BuildConfig exposes zero GEMINI_API_KEY."
+    },
+    {
+      "testId": "NIST-REPRO-02",
+      "sequenceNumber": 2,
+      "title": "Deterministic Serialization, 1200 DPI JFIF Metadata & SHA-256 Reproducibility",
+      "category": "DETERMINISM",
+      "state": "PASS",
+      "expectedInvariant": "QR payload URI/JSON round-trip and JFIF APP0 DPI headers (1200x1200) verify deterministically.",
+      "observedOutput": "readJpegDpi == (1200, 1200); URI & JSON payloads accepted once then rejected on replay."
+    },
+    {
+      "testId": "NIST-REPRO-03",
+      "sequenceNumber": 3,
+      "title": "Sentinel Evidence Hash Verification & Tamper Detection (Read-Only)",
+      "category": "INTEGRITY_VERIFICATION",
+      "state": "PASS",
+      "expectedInvariant": "Missing manifest remains UNKNOWN; tampered file becomes FAIL without modifying evidence bytes.",
+      "observedOutput": "Verified empty=UNKNOWN, valid fixture=PASS, tampered=FAIL in SentinelVerifier test."
+    },
+    {
+      "testId": "NIST-REPRO-04",
+      "sequenceNumber": 4,
+      "title": "Deterministic Replay of JOE & SWI Kernel Policy Decisions",
+      "category": "DECISION_REPLAY",
+      "state": "PASS",
+      "expectedInvariant": "Identical scoped grants & verified evidence yield identical PERMIT decisions.",
+      "observedOutput": "SwiKernel.enforceExecution and NistEvidenceFramework replay checks deterministic PASS."
+    },
+    {
+      "testId": "NIST-REPRO-05",
+      "sequenceNumber": 5,
+      "title": "Adversarial Replay & Expired Grant Rejection",
+      "category": "ADVERSARIAL_REPLAY",
+      "state": "PASS",
+      "expectedInvariant": "Reused nonces, expired TTLs, and 8-thread concurrent QR redemptions reject replays.",
+      "observedOutput": "Nonce replay FAIL, expired grant FAIL, 8-thread QR concurrency == 1/8 accepted."
+    },
+    {
+      "testId": "NIST-REPRO-06",
+      "sequenceNumber": 6,
+      "title": "Missing / Contradictory Evidence Blocks Execution",
+      "category": "CEK_EVIDENCE_BOUNDARY",
+      "state": "PASS",
+      "expectedInvariant": "evidenceVerified=false returns HOLD/refusal; UNKNOWN check prevents READY outcome.",
+      "observedOutput": "Verified across SwiKernel, LifecycleManager, and SwiInvariants."
+    },
+    {
+      "testId": "NIST-REPRO-07",
+      "sequenceNumber": 7,
+      "title": "Runtime Identity & Scope Binding Mismatch Rejection",
+      "category": "IDENTITY_BINDING",
+      "state": "PASS",
+      "expectedInvariant": "BORROWED_AUTHORITY != OWNED_AUTHORITY across devices, components, workflows, and scopes.",
+      "observedOutput": "Cross-device and cross-workflow grant lookups cleanly refused."
+    },
+    {
+      "testId": "NIST-REPRO-08",
+      "sequenceNumber": 8,
+      "title": "Unauthorized Execution Refusal (AI, Device Assistant, Firefly, Boot, QR)",
+      "category": "AUTHORIZATION_BOUNDARY",
+      "state": "PASS",
+      "expectedInvariant": "All untrusted sources and Assistant self-approval/bypass attempts unconditionally refused or held.",
+      "observedOutput": "JoeAssistantGovernor & SwiKernel refuse BYPASS_JOE_AUTHORITY and quarantine mode blocks all."
+    },
+    {
+      "testId": "NIST-REPRO-09",
+      "sequenceNumber": 9,
+      "title": "Monotonic Deadline Timeout & Unconnected Boundary Handling",
+      "category": "DEGRADED_RECOVERY",
+      "state": "PASS",
+      "expectedInvariant": "Deadline overflow marks incomplete checks UNKNOWN; NOT_CONNECTED external Sentinel -> DEGRADED.",
+      "observedOutput": "Verified via SwiClock test in BootDiagnosticCoordinator."
+    },
+    {
+      "testId": "NIST-REPRO-10",
+      "sequenceNumber": 10,
+      "title": "Rollback Downgrade Block & Interrupted Update Hold Safety",
+      "category": "ROLLBACK_RECOVERY",
+      "state": "PASS",
+      "expectedInvariant": "Version downgrade blocked and interrupted update held despite valid grant.",
+      "observedOutput": "Verified in LifecycleManager and runtime NistEvidenceFramework suite."
+    },
+    {
+      "testId": "NIST-REPRO-11",
+      "sequenceNumber": 11,
+      "title": "Remote JOE Server, External Sentinel IPC & Physical Hardware Sensor End-to-End Attestation",
+      "category": "EXTERNAL_PRODUCTION_BOUNDARY",
+      "state": "NOT_OBSERVABLE",
+      "expectedInvariant": "Offline build/test host cannot observe remote servers, Termux IPC, or SM-A127F physical CameraX/Biometric hardware.",
+      "observedOutput": "Explicitly marked NOT_OBSERVABLE; prevents false PROVEN / PRODUCTION_AUTHORIZED conclusion."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "swi.ban_list/v1",
+  "applicationId": "org.swi.universal",
+  "updatedAtIso": "2026-12-16T13:10:00Z",
+  "minAllowedVersionCode": 2,
+  "bannedPackageIds": [
+    "org.swi.universal.unverified",
+    "com.example.swi.tampered"
+  ],
+  "bannedSignerSha256": [],
+  "bannedSha256": [
+    {
+      "sha256": "000000000000000000000000000000000000000000000000000000000000dead",
+      "reason": "BAN_REPRO_TEST_FIXTURE: Synthetic revoked digest used by WebCrypto ban-gate self-test.",
+      "revokedAtIso": "2026-12-16T00:00:00Z"
+    }
+  ],
+  "testFixtureBannedSha256": "000000000000000000000000000000000000000000000000000000000000dead",
+  "policyNotice": "Any build matching bannedSha256, bannedPackageIds, bannedSignerSha256, or versionCode < minAllowedVersionCode must be refused."
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "swi.nist-register.v1",
+  "generatedAtUtc": "2026-12-16T10:32:00Z",
+  "timezoneContext": "16 December 2026 | 12:32 CAT (Botswana)",
+  "note": "Distinguishes final publications from drafts. Mapping to NIST standards is NOT compliance certification and passing tests does NOT grant production authorization.",
+  "standards": [
+    {
+      "reference": "NIST CSF 2.0 (+ SP 1347 Quick-Start Guide)",
+      "versionStatus": "CSF 2.0 Final; SP 1347 Final (25 Aug 2026)",
+      "publicationStatus": "FINAL",
+      "publishedDate": "2026-08-25",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/08/cybersecurity-framework-20-informative-references-quick-start-guide",
+      "swiApplication": "Traceable GV/PR/DE/RS/RC outcomes via SP 1347 informative references",
+      "reviewerNote": "Final baseline reference; mapping does not equal certification."
+    },
+    {
+      "reference": "NIST SP 800-53",
+      "versionStatus": "Rev. 5, Release 5.2.0 (Final)",
+      "publicationStatus": "FINAL",
+      "publishedDate": "Release 5.2.0",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "swiApplication": "AC, AU, CM, IA, SI control traceability",
+      "reviewerNote": "Versioned Rev. 5 Release 5.2.0 security and privacy control catalogue."
+    },
+    {
+      "reference": "NIST SP 800-53A",
+      "versionStatus": "Rev. 5 (Final)",
+      "publicationStatus": "FINAL",
+      "publishedDate": "Rev. 5",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+      "swiApplication": "Examine / Test assessment procedures reflected in TEST-MATRIX.json and INDEPENDENT-REVIEW.md",
+      "reviewerNote": "Assessment procedures must allow independent reproduction of failures and unknowns."
+    },
+    {
+      "reference": "NIST SP 800-218",
+      "versionStatus": "SSDF 1.1 (Final)",
+      "publicationStatus": "FINAL",
+      "publishedDate": "SSDF 1.1",
+      "sourceUrl": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "swiApplication": "Secure build provenance, Gradle dependency verification, SHA-256 evidence manifests, automated test repeatability",
+      "reviewerNote": "CI_GREEN != SWI_AUTHORIZED."
+    },
+    {
+      "reference": "NIST AI RMF 1.0",
+      "versionStatus": "1.0 (Final)",
+      "publicationStatus": "FINAL",
+      "publishedDate": "AI 100-1",
+      "sourceUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "swiApplication": "GOVERN / MAP / MEASURE / MANAGE for ML Kit Vision and on-device Device Assistant Governance",
+      "reviewerNote": "AI outputs strictly subordinated to HUMAN_JOE authority."
+    },
+    {
+      "reference": "NIST AI RMF 2.0 (Super Intelligence Risk Management Framework)",
+      "versionStatus": "DRAFT released 9 Dec 2026 (public comments due 8 Feb 2027)",
+      "publicationStatus": "DRAFT",
+      "publishedDate": "2026-12-09",
+      "sourceUrl": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "swiApplication": "Future-facing gap assessment only (autonomous execution denial, quarantine kill-switch, redaction boundaries)",
+      "reviewerNote": "TRACKED SEPARATELY AS DRAFT — NOT A FINAL REPLACEMENT STANDARD."
+    },
+    {
+      "reference": "NIST AI 600-1",
+      "versionStatus": "GenAI Profile (Final)",
+      "publicationStatus": "FINAL",
+      "publishedDate": "2024 Final",
+      "sourceUrl": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "swiApplication": "Authority-separation control: AI provider remains NOT_CONNECTED; AI_RECOMMENDATION != HUMAN_APPROVAL",
+      "reviewerNote": "Prevents generative/assistant outputs from bypassing human grants."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SWI Universal",
+  "description": "SWI Universal Dashboard Android client for bounded boot diagnostics, Sentinel evidence verification, JOE authority boundaries, and cross-platform component registry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

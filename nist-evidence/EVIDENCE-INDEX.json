@@ -1,0 +1,63 @@
+{
+  "schema": "swi.evidence-index.v1",
+  "generatedAtUtc": "2026-12-16T10:32:00Z",
+  "evidenceDirectory": "nist-evidence",
+  "items": [
+    {
+      "evidenceId": "EV-NIST-REGISTER",
+      "fileName": "NIST-REGISTER.json",
+      "sha256": "332f6ec7052d7eda392fbc1f4aed0dfdb1a5d37b7774c9060661b122321236b5",
+      "byteSize": 3709,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-CONTROL-MAPPING",
+      "fileName": "CONTROL-MAPPING.csv",
+      "sha256": "85e245b39c93be27c3774cbeff594d7696fe224130a9c3d865789c25649e4294",
+      "byteSize": 2162,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-CLAIMS-REGISTER",
+      "fileName": "CLAIMS-REGISTER.json",
+      "sha256": "2938ae81dd74466c56a5110b77975b4bff223ecac9b54a7fba695b3871164d3b",
+      "byteSize": 3456,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-TEST-MATRIX",
+      "fileName": "TEST-MATRIX.json",
+      "sha256": "6acf7bc795a604fbec8b0cd93b47c60ce44caf8b380739039666d8dea409e877",
+      "byteSize": 5159,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-FAILURE-REGISTER",
+      "fileName": "FAILURE-REGISTER.json",
+      "sha256": "1e2f80023cc138c87cb801e49e0966e8f6f2268d26d622268f4bdfc0eb6cb443",
+      "byteSize": 2023,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-BUILD-STATE",
+      "fileName": "BUILD-STATE.json",
+      "sha256": "9808aaaf0244c94ed9f29dd5c522f501ece11bc5cc89373dce91ca110b67ee18",
+      "byteSize": 699,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-REPRODUCE",
+      "fileName": "REPRODUCE.md",
+      "sha256": "9812c734e2a4e2772b8d7289703c746091174e8b4e40c784426cfc692f8c159c",
+      "byteSize": 1973,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    },
+    {
+      "evidenceId": "EV-INDEPENDENT-REVIEW",
+      "fileName": "INDEPENDENT-REVIEW.md",
+      "sha256": "b3ec0fc29221eb63beddb0bb0d260ecd7ec283477ef866d790e76fa2a3d477db",
+      "byteSize": 2246,
+      "provenance": "SWI-UNIVERSAL-DASHBOARD (org.swi.universal v0.2.0) local NIST evidence bundle"
+    }
+  ]
+}

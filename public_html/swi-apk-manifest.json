@@ -1,0 +1,19 @@
+{
+  "schema": "swi.apk_manifest/v1",
+  "applicationId": "org.swi.universal",
+  "appName": "SWI Universal",
+  "versionName": "0.2.0",
+  "versionCode": 2,
+  "buildType": "debug",
+  "targetDevice": "Samsung SM-A127F (Android 13, arm64-v8a)",
+  "minSdk": 24,
+  "targetSdk": 36,
+  "apkRelativePath": "downloads/swi-universal-latest.apk",
+  "fileName": "swi-universal-latest.apk",
+  "byteSize": 81212069,
+  "sha256": "61503cfba3cfce46570c53fac97306e78e548a6cf1d5afd9cf440270b7f4f6b2",
+  "sha512": "fdb967f68d64f3db10b468828743455e135f47190cf7c54590f97c285c8a713bd98650170eeb6b33791db416383bc061170f4039d3776a2a135298863cab032c",
+  "banListPath": "ban-list.json",
+  "generatedAtIso": "2026-12-16T13:09:31.920Z",
+  "governanceNotice": "SHA-256 verification and Hostinger delivery never substitute for on-device Camera Verification or human JOE authority."
+}

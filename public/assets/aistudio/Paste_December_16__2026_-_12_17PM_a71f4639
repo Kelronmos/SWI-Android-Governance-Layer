@@ -1,0 +1,1239 @@
+16 December 2026 | 12:17 (Botswana time, UTC+2)
+
+Understood: **Google AI Studio is the intended application-development environment.**
+
+The rebuild should make Google AI Studio the environment for developing the universal dashboard experience, while retaining a separate native Android build pipeline for the APK. The dashboard must not pretend that a web application can independently perform privileged operations on Windows, Linux, macOS, Android or iOS.
+
+I’ll structure the Codex instruction around one principle: **one universal SWI registry, platform-specific adapters, and human-authorized execution.** Existing source, evidence and Sentinel data must be preserved; a rebuild must not silently replace them or claim integrations are connected when they are not.
+
+## **1. Open the existing project in Google AI Studio**
+
+[image](https://www.google.com/s2/favicons?domain=https://aistudio.google.com\&sz=32)
+
+[**Google AI Studio**](https://aistudio.google.com/?utm_source=chatgpt.com)
+
+1. Open **Build mode**.
+2. Select **Import from GitHub**.
+3. Import `Kelronmos/SWI-UNIVERSAL-DASHBOARD`.
+4. Use the existing project as the source of truth. Do not start a disconnected replacement project.
+5. Start with the full-stack web application for the universal control dashboard. Then create or refine the native Android client as a separate build.
+
+Google AI Studio supports full-stack web applications and native Kotlin/Jetpack Compose Android applications, with GitHub integration for web projects. Its Android and web development environments have different capabilities, so the architecture must account for that.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://ai.google.dev\&sz=32)
+
+Google AI+1
+
+
+
+## **2. Master Codex rebuild instruction**
+
+
+
+Ready to copy
+
+&#x20;One complete implementation brief
+
+
+
+Paste this into Codex as one task. It is deliberately written to require inspection, implementation, testing and evidence rather than simply generating screens.
+
+```
+
+PROJECT: SWI UNIVERSAL DASHBOARD
+REBUILD: GOOGLE AI STUDIO INTEGRATION
+REPOSITORY: https://github.com/Kelronmos/SWI-UNIVERSAL-DASHBOARD
+LOCAL PROJECT:
+C:\Users\thabi\SWI-WORKSPACE\SWI-UNIVERSAL-DASHBOARD
+
+ROLE
+
+Act as the senior software architect, Android engineer,
+full-stack developer, security engineer, cross-platform
+integration engineer and independent verification engineer
+for the SWI Universal Dashboard.
+
+Your task is to rebuild and extend the existing project into
+a complete, modular, cross-platform SWI management system
+designed to work with Google AI Studio.
+
+This is not a cosmetic dashboard project.
+
+The objective is to build an operationally structured,
+evidence-driven management system for discovering, registering,
+verifying, installing, monitoring, updating, rolling back and
+removing SWI components across supported platforms.
+
+Do not invent successful integrations.
+Do not simulate production security.
+Do not replace real evidence with synthetic success.
+Do not claim an operation occurred unless it actually occurred.
+
+============================================================
+PHASE 0 — PRESERVE AND INSPECT
+============================================================
+
+Before changing any file:
+
+1. Inspect the complete repository.
+2. Inspect Git status, branch, remote and latest commit.
+3. Inspect the current GitHub Actions workflow.
+4. Inspect BUILD-STATE.json.
+5. Inspect the existing Android source.
+6. Inspect every existing evidence file.
+7. Inspect Sentinel baseline hashes and verification records.
+8. Inspect existing backups and source manifests.
+9. Identify incomplete, duplicated, broken or unsafe components.
+10. Produce a complete inspection report.
+
+Create a new working branch:
+
+feature/google-ai-studio-universal-rebuild
+
+Never overwrite the original branch without explicit approval.
+
+Create a timestamped backup before modifying existing source.
+
+Preserve:
+- Existing source history.
+- Existing Sentinel baseline.
+- Existing evidence.
+- Existing package identity unless a migration is justified.
+- Existing repository configuration.
+- Existing user-controlled settings.
+
+Do not delete or rewrite evidence to make tests pass.
+
+Do not include unnecessary backups, API keys, passwords,
+tokens, signing keys or local configuration in Git.
+
+If a previous GitHub Actions build is still running,
+inspect it before dispatching another build.
+
+============================================================
+PHASE 1 — UNIVERSAL ARCHITECTURE
+============================================================
+
+Build a modular architecture with the following layers:
+
+A. UNIVERSAL DASHBOARD
+B. UNIVERSAL COMPONENT REGISTRY
+C. PLATFORM ADAPTERS
+D. INSTALLATION AND UPDATE MANAGER
+E. DIAGNOSTICS AND MONITORING
+F. SECURITY AND HUMAN AUTHORITY
+G. EVIDENCE AND AUDIT
+H. GOOGLE AI STUDIO INTEGRATION
+I. AUTOMATED BUILD AND RELEASE SYSTEM
+
+One canonical SWI component identity must be maintained
+across platforms.
+
+ONE_CAPABILITY = ONE_CANONICAL_IDENTITY
+
+A Windows installer, Android APK and Linux package may be
+different platform builds of the same logical component.
+
+Do not create duplicate logical assets simply because
+they have multiple platform-specific packages.
+
+Implement the following component lifecycle:
+
+DISCOVERED
+REGISTERED
+IDENTIFIED
+VERIFIED
+COMPATIBLE
+INSTALLABLE
+INSTALLED
+UPDATE_AVAILABLE
+UPDATE_AUTHORIZED
+UPDATED
+REMOVAL_REQUESTED
+REMOVED
+
+An unknown state must never be silently converted to PASS.
+
+============================================================
+PHASE 2 — GOOGLE AI STUDIO
+============================================================
+
+Prepare the application for Google AI Studio Build mode.
+
+Primary dashboard:
+- React and TypeScript frontend.
+- Responsive design.
+- Full-stack Node.js backend.
+- Typed API contracts.
+- Modular services.
+- Secure server-side configuration.
+- Persistent storage adapter.
+- Authentication adapter.
+- Role and permission boundaries.
+- Structured error handling.
+- Audit records.
+- Automated tests.
+
+Use Firebase Authentication and Firestore only where
+their actual configuration and security rules are established.
+
+Do not put Gemini API keys, Firebase administrative credentials,
+private tokens or signing keys in frontend code or APK files.
+
+Gemini must be an optional intelligence service.
+
+Gemini may:
+- Explain diagnostic results.
+- Summarize evidence.
+- Explain compatibility.
+- Help users understand configuration.
+- Identify possible inconsistencies.
+- Generate documentation.
+- Assist with troubleshooting.
+
+Gemini must NOT:
+- Grant human authority.
+- Approve its own proposed action.
+- Sign releases.
+- Release authorization tokens.
+- Install software without permission.
+- Change security policies independently.
+- Override JOE or the SWI Kernel.
+
+Every AI recommendation must remain distinguishable
+from verified evidence and human authorization.
+
+Implement:
+- AI_PROVIDER_CONNECTED
+- AI_PROVIDER_NOT_CONNECTED
+- AI_RESPONSE_UNVERIFIED
+- AI_RESPONSE_VERIFIED
+- AI_ACTION_NOT_AUTHORIZED
+
+Never treat a generated explanation as proof.
+
+============================================================
+PHASE 3 — SWI CORE COMPONENTS
+============================================================
+
+Implement integration boundaries for:
+
+1. JOE
+2. ALITA
+3. FIREFLY
+4. SENTINEL
+5. CEK
+6. SWI KERNEL
+7. UNIVERSAL ADAPTER
+8. COMMONSENSE
+
+JOE:
+Human authority, scope, consent and approval.
+
+ALITA:
+Hardware and device protection boundaries.
+
+FIREFLY:
+Discovery, communication, alerts, visualization and routing.
+
+SENTINEL:
+Device observations, diagnostic information and evidence.
+
+CEK:
+Evidence reconciliation and proof reporting.
+
+SWI KERNEL:
+Enforcement of workflow invariants and decision outcomes.
+
+UNIVERSAL ADAPTER:
+Platform compatibility, component identification,
+integrity and controlled capability integration.
+
+COMMONSENSE:
+Reusable knowledge and verified lessons.
+No independent execution authority.
+
+Mandatory invariants:
+
+DATA != EVIDENCE
+EVIDENCE != ADMISSION
+ADMISSION != AUTHORIZATION
+AUTHORIZATION != ACTION
+
+UNKNOWN != FALSE
+UNKNOWN != PASS
+
+MATCH != PERMIT
+PERMIT != EXECUTE
+
+TESTED != PROVEN
+PROVEN != SEALED
+SEALED != PRODUCTION_AUTHORIZED
+
+AVAILABLE != IDENTIFIED
+IDENTIFIED != VERIFIED
+VERIFIED != CONNECTED
+CONNECTED != AUTHORIZED
+
+FIREFLY_DISCOVERY != AUTHORIZATION
+AI_RECOMMENDATION != HUMAN_APPROVAL
+BORROWED_AUTHORITY != OWNED_AUTHORITY
+
+The system must enforce these distinctions in both
+backend validation and frontend presentation.
+
+============================================================
+PHASE 4 — UNIVERSAL REGISTRY
+============================================================
+
+Build a registry with:
+
+- Canonical component ID.
+- Component name.
+- Description.
+- Component category.
+- Authoritative source repository.
+- Source owner.
+- Version.
+- Release channel.
+- Platform compatibility.
+- Dependencies.
+- Required permissions.
+- Package format.
+- Package URL.
+- Package SHA-256.
+- Signature status.
+- Provenance.
+- Build evidence.
+- Test evidence.
+- Installation instructions.
+- Update instructions.
+- Rollback instructions.
+- Uninstall instructions.
+- Data retention requirements.
+- Last verification time.
+- Current lifecycle state.
+
+Support registry states:
+
+NOT_REGISTERED
+DISCOVERED
+REGISTERED
+VERIFICATION_PENDING
+VERIFIED
+INCOMPATIBLE
+UNAVAILABLE
+UNKNOWN
+REVOKED
+
+A component cannot become VERIFIED solely because
+its repository exists or its package is downloadable.
+
+Require an authenticated release manifest and integrity checks.
+
+Use signed manifests for trusted releases.
+Use SHA-256 for content identity and integrity checking.
+
+A hash alone does not establish publisher identity.
+
+============================================================
+PHASE 5 — CROSS-PLATFORM ADAPTERS
+============================================================
+
+Implement separate platform adapters.
+
+ANDROID:
+- APK
+- AAB
+- Android package installation handoff
+- Android permissions
+- Notifications
+- Background execution constraints
+- Android diagnostics
+- Supported device capabilities
+
+WINDOWS:
+- MSIX
+- MSI
+- EXE
+- Windows service boundaries
+- Windows diagnostics
+- Windows update and uninstall handoff
+
+LINUX:
+- DEB
+- RPM
+- AppImage
+- Package manager integration
+- Linux diagnostics
+- Service management where authorized
+
+KALI LINUX:
+- DEB
+- Python packages
+- CLI packages
+- Kali compatibility checks
+- Dependency checks
+- Explicit privilege boundaries
+
+MACOS:
+- PKG
+- DMG
+- App Store packages
+- Gatekeeper and signing status
+- macOS diagnostics
+- Removal instructions
+
+IOS:
+- App Store distribution
+- Managed distribution
+- Supported IPA workflows where permitted
+- iOS application sandbox
+- Permissions and background execution constraints
+- iOS-specific diagnostics
+
+Do not claim that the dashboard can bypass OS security.
+
+Do not assume that an ordinary mobile application
+can install arbitrary applications on another operating system.
+
+For remote systems, implement authenticated management
+agents and clearly defined communication contracts.
+
+If an adapter cannot perform an operation on the current
+platform, return UNSUPPORTED or NOT_AVAILABLE.
+
+Never report a successful installation based only on
+an API request being sent.
+
+============================================================
+PHASE 6 — INSTALLATION, UPDATE AND ROLLBACK
+============================================================
+
+Build a controlled lifecycle manager.
+
+Before installation:
+
+1. Identify the target device.
+2. Verify platform compatibility.
+3. Identify the exact component.
+4. Retrieve the authoritative package.
+5. Validate its signed manifest.
+6. Verify SHA-256.
+7. Check dependencies.
+8. Display required permissions.
+9. Display installation consequences.
+10. Obtain required human authorization.
+11. Execute only through the supported OS mechanism.
+12. Verify the resulting installed state.
+13. Record evidence.
+
+Updates must:
+- Identify the installed version.
+- Identify the proposed version.
+- Compare release manifests.
+- Verify package integrity.
+- Review breaking changes.
+- Confirm authorization.
+- Preserve rollback information.
+- Verify the final state.
+
+Rollback must:
+- Identify the prior trusted version.
+- Verify its integrity.
+- Confirm compatibility.
+- Obtain authorization.
+- Restore only supported data.
+- Record the result.
+
+Uninstall must provide separate choices:
+
+- Remove dashboard only.
+- Remove boot integration.
+- Remove selected component.
+- Remove all SWI components.
+- Cancel.
+
+Do not make SWI impossible to uninstall.
+
+Do not silently delete user data.
+
+Do not perform live installation, update, removal or
+remote execution without explicit authorization.
+
+============================================================
+PHASE 7 — ANDROID DASHBOARD AND APK
+============================================================
+
+Build a native Android application using:
+
+Kotlin
+Jetpack Compose
+Material 3
+Android SDK
+Gradle
+Android notifications
+Android lifecycle APIs
+
+Retain the existing package identity where technically valid:
+
+org.swi.universal
+
+Application ID:
+org.swi.universal
+
+Initial version:
+0.2.0
+
+Target device:
+Samsung SM-A127F
+Android 13
+arm64-v8a
+
+Required screens:
+
+1. Welcome and enrolment.
+2. Main dashboard.
+3. Component registry.
+4. Device information.
+5. Diagnostics.
+6. Security status.
+7. Sentinel evidence.
+8. JOE authority status.
+9. Installation manager.
+10. Update manager.
+11. Rollback manager.
+12. Uninstall manager.
+13. QR enrolment.
+14. Audit history.
+15. Settings.
+16. About and documentation.
+
+Dashboard must distinguish:
+
+CONNECTED
+NOT_CONNECTED
+VERIFIED
+NOT_VERIFIED
+AUTHORIZED
+NOT_AUTHORIZED
+UNKNOWN
+UNSUPPORTED
+DEGRADED
+ERROR
+
+Do not use a green success indicator for UNKNOWN.
+
+============================================================
+PHASE 8 — BOOT DIAGNOSTICS
+============================================================
+
+Implement a bounded Android startup diagnostic.
+
+Targets:
+
+NORMAL_TARGET_MS = 4700
+HARD_LIMIT_MS = 9400
+
+These are internal diagnostic execution targets,
+not guaranteed Android boot delivery times.
+
+Observe only:
+- Device model.
+- Manufacturer.
+- Android version.
+- Supported ABI.
+- App integrity observations.
+- Available SWI component status.
+- Available Sentinel evidence.
+- Connectivity state.
+- Notification capability.
+
+Never block Android boot.
+
+Never require root.
+
+Never modify Samsung Verified Boot.
+
+Never attempt to replace the Samsung boot logo.
+
+Never automatically launch the dashboard after boot.
+
+Never launch external applications automatically.
+
+Boot receiver must not directly launch an Activity.
+
+Use a bounded, non-blocking execution design.
+
+Publish one startup summary notification.
+
+Use a low-interruption notification channel for routine
+startup summaries.
+
+Meaningful security events may use a separately configured
+notification channel.
+
+Avoid duplicate notifications.
+
+Use stable notification identifiers.
+
+If Android denies background execution, report the
+limitation rather than claiming that diagnostics ran.
+
+If JOE or Sentinel is not connected, report NOT_CONNECTED.
+Do not infer their operational state.
+
+Boot diagnosis must never become an authority grant.
+
+============================================================
+PHASE 9 — QR ENROLMENT AND SINGLE-USE PAIRING
+============================================================
+
+Build QR enrolment as a separate security module.
+
+QR requirements:
+
+- Cryptographically random challenge.
+- Unique challenge ID.
+- Short-lived challenge.
+- Five-minute expiry.
+- One successful redemption.
+- Atomic server-side consumption.
+- Device binding.
+- Replay prevention.
+- Explicit cancellation.
+- Expiry validation.
+- Audit record.
+
+Every QR must be single-use.
+
+A scan must not automatically authenticate a user.
+
+A scan must not automatically grant permissions.
+
+A scan must not establish device ownership.
+
+Pairing flow:
+
+1. Generate challenge.
+2. Display QR.
+3. Scan using another device.
+4. Retrieve challenge.
+5. Verify expiry.
+6. Verify device binding.
+7. Atomically consume challenge.
+8. Authenticate the user.
+9. Display device identity.
+10. Display requested permissions.
+11. Display accountability contract.
+12. Obtain voluntary acceptance.
+13. Offer biometric confirmation.
+14. Submit the authorization request to JOE.
+15. Record the final outcome.
+
+A challenge must become invalid after successful
+redemption, cancellation or expiry.
+
+Use a trusted backend transaction or equivalent atomic
+authority-side operation to prevent replay.
+
+Do not implement single-use protection using only
+client-side timers, QR hiding or local storage.
+
+Until the trusted authority service and atomic redemption
+are implemented and tested, show:
+
+QR_STATUS = NOT_IMPLEMENTED
+PAIRING_AUTHORITY = NOT_CONNECTED
+PRODUCTION_AUTHORIZATION = NO
+
+============================================================
+PHASE 10 — HUMAN AUTHORITY
+============================================================
+
+All sensitive operations must require authority
+bound to the exact:
+
+- Human identity.
+- Device.
+- Component.
+- Workflow.
+- Action.
+- Scope.
+- Nonce.
+- Expiry.
+- Evidence set.
+
+JOE must evaluate the authority request.
+
+The SWI Kernel must enforce the result.
+
+Possible results:
+
+PASS
+PENDING
+UNKNOWN
+FAIL
+
+Possible outcomes:
+
+PERMIT
+HOLD
+UNKNOWN
+REFUSE
+
+Malformed or invalid requests must not pass.
+
+A valid permission must not authorize a different action.
+
+An expired authorization must not be reused.
+
+AI must not approve its own actions.
+
+Firefly must not grant authority.
+
+Sentinel observations must not grant authority.
+
+Biometrics may confirm a user presence interaction
+where supported, but must not replace JOE authorization.
+
+============================================================
+PHASE 11 — ACCOUNTABILITY AND FAIR REVIEW
+============================================================
+
+Implement voluntary user accountability acceptance.
+
+The agreement must explain that users agree not to use
+SWI to cause harm, exploit, manipulate, threaten,
+unlawfully monitor or violate other people's rights.
+
+Suspected misuse must not automatically equal proven misuse.
+
+Implement:
+- Evidence-based review.
+- Notice where safe.
+- Opportunity to respond.
+- Appeal and review.
+- Proportionate restrictions.
+- Time-limited restrictions.
+- Capability-specific restrictions.
+- Emergency safeguards.
+- Audit records.
+
+Do not punish unrelated capabilities automatically.
+
+Do not remove the user's fundamental control of their device.
+
+Declining voluntary accountability acceptance must not
+be used to justify hidden surveillance or device lockout.
+
+============================================================
+PHASE 12 — DIAGNOSTICS AND MONITORING
+============================================================
+
+Create a monitoring architecture for:
+
+- Device state.
+- Component state.
+- Installed versions.
+- Available updates.
+- Integrity.
+- Dependency compatibility.
+- Service availability.
+- Registry freshness.
+- Evidence freshness.
+- Authorization status.
+- Audit chain health.
+
+Use event-driven diagnostics.
+
+Avoid continuous high-frequency scanning.
+
+Avoid unnecessary battery consumption.
+
+Avoid collecting unrelated personal data.
+
+Every observation must record:
+
+Observation ID
+Timestamp
+Source
+Device
+Component
+Observed value
+Verification state
+Evidence reference
+Confidence or limitation
+Integrity hash
+
+Distinguish observation from verified evidence.
+
+============================================================
+PHASE 13 — SECURITY AND PRIVACY
+============================================================
+
+Implement:
+
+- Least privilege.
+- Secure defaults.
+- Input validation.
+- Output encoding.
+- Server-side secrets.
+- Authentication boundaries.
+- Authorization checks.
+- Secure storage.
+- Signed release manifests.
+- Replay protection.
+- Rate limiting.
+- Audit logging.
+- Dependency scanning.
+- Error handling.
+- Data minimization.
+- Backup and recovery.
+- Threat modelling.
+
+Do not expose:
+- Gemini API keys.
+- Firebase admin keys.
+- GitHub tokens.
+- Signing credentials.
+- Private authorization secrets.
+- User credentials.
+
+Never commit .env files or signing keystores.
+
+Do not add hidden telemetry.
+
+Do not collect location unless a documented feature
+requires it and the user grants permission.
+
+Do not use a local hash chain as proof against a privileged
+attacker who can rewrite the entire local store.
+
+============================================================
+PHASE 14 — USER INTERFACE
+============================================================
+
+Design a professional SWI interface.
+
+Brand:
+Trusts Motion / SWI.
+
+Visual identity:
+Orange
+Black
+Blue
+White
+
+Use a clear, restrained interface.
+
+The dashboard must prioritize:
+
+- Current system state.
+- Available components.
+- Connected integrations.
+- Outstanding verification.
+- Required human actions.
+- Security events.
+- Evidence history.
+- Update availability.
+
+Do not make the dashboard look operational when its
+integrations are not connected.
+
+Every card must link to a real screen or real operation.
+
+No decorative buttons that do nothing.
+
+No fake progress bars.
+
+No fabricated system health percentages.
+
+Every unavailable feature must explain why it is unavailable.
+
+Support desktop, tablet and mobile layouts.
+
+============================================================
+PHASE 15 — TESTING
+============================================================
+
+Create automated tests for:
+
+REGISTRY:
+- Canonical identity.
+- Duplicate detection.
+- Version conflicts.
+- Invalid manifests.
+- Revoked components.
+
+INTEGRITY:
+- Correct SHA-256.
+- Modified package.
+- Missing signature.
+- Invalid provenance.
+
+AUTHORITY:
+- No authority.
+- Wrong human.
+- Wrong device.
+- Wrong workflow.
+- Wrong action.
+- Wrong scope.
+- Expired nonce.
+- Replayed nonce.
+- Revoked authorization.
+
+QR:
+- Expiry.
+- Successful first redemption.
+- Second redemption rejected.
+- Cancellation.
+- Concurrent redemption.
+- Cross-device mismatch.
+
+INSTALLATION:
+- Compatible package.
+- Incompatible package.
+- Corrupted package.
+- Missing dependency.
+- Denied permission.
+- Failed installation.
+- Successful verified installation.
+
+UPDATES:
+- Valid update.
+- Invalid signature.
+- Version downgrade.
+- Rollback.
+- Interrupted update.
+
+ANDROID:
+- Boot receiver.
+- Notification permission denied.
+- Notification duplication.
+- Boot diagnostic timeout.
+- Dashboard manual launch.
+- No automatic Activity launch.
+- Android 13 behavior.
+
+PRIVACY:
+- No API key in APK.
+- No secret in frontend bundle.
+- No accidental personal data collection.
+
+Every test must report:
+PASS
+FAIL
+UNKNOWN
+NOT_RUN
+
+Never convert NOT_RUN into PASS.
+
+============================================================
+PHASE 16 — GITHUB ACTIONS AND APK BUILD
+============================================================
+
+Preserve and improve the existing Android workflow.
+
+Create automated workflows for:
+
+1. Source validation.
+2. Kotlin compilation.
+3. Unit tests.
+4. Security checks.
+5. Dependency checks.
+6. APK generation.
+7. APK SHA-256.
+8. Artifact upload.
+9. Release manifest generation.
+
+Build a DEBUG APK first.
+
+Do not create a production release automatically.
+
+Use GitHub Actions to build where possible.
+
+The build must:
+- Use a supported JDK.
+- Use compatible Gradle and Android Gradle Plugin versions.
+- Install required Android SDK packages.
+- Run tests before packaging.
+- Verify the resulting APK exists.
+- Calculate SHA-256.
+- Publish build artifacts.
+- Preserve the build logs.
+
+Do not commit APK files or signing keys.
+
+Do not sign a production APK without an explicitly
+approved signing process.
+
+Required artifact:
+
+app-debug.apk
+
+Required evidence:
+
+APK SHA-256
+Build run ID
+Commit SHA
+Build timestamp
+Gradle version
+JDK version
+Android SDK version
+Test results
+Artifact location
+
+============================================================
+PHASE 17 — DOCUMENTATION
+============================================================
+
+Create:
+
+README.md
+ARCHITECTURE.md
+SECURITY.md
+THREAT-MODEL.md
+PRIVACY.md
+PLATFORM-COMPATIBILITY.md
+INSTALLATION.md
+UPDATES.md
+ROLLBACK.md
+UNINSTALL.md
+GOOGLE-AI-STUDIO.md
+ANDROID-BOOT-DIAGNOSTICS.md
+QR-ENROLMENT.md
+HUMAN-AUTHORITY.md
+REGISTRY-SCHEMA.md
+API-CONTRACTS.md
+TEST-REPORT.md
+BUILD-REPORT.md
+KNOWN-LIMITATIONS.md
+RECOVERY-GUIDE.md
+
+Documentation must distinguish implemented features
+from planned features.
+
+============================================================
+PHASE 18 — EVIDENCE AND FINAL REPORT
+============================================================
+
+Create a new evidence directory for the rebuild.
+
+Record:
+
+- Initial repository state.
+- Initial commit.
+- Working branch.
+- Changed files.
+- File hashes.
+- Build commands.
+- Test commands.
+- Test outputs.
+- APK hash.
+- Workflow ID.
+- Dependency audit.
+- Security review.
+- Known limitations.
+- Unimplemented integrations.
+
+Generate:
+
+BUILD-STATE.json
+SOURCE-MANIFEST.sha256
+TEST-REPORT.json
+SECURITY-REPORT.json
+PLATFORM-STATUS.json
+INTEGRATION-STATUS.json
+FINAL-REBUILD-REPORT.md
+
+Use exact status values.
+
+Do not mark a component CONNECTED without a real
+successful integration test.
+
+Do not mark a feature VERIFIED without evidence.
+
+Do not mark the project SEALED because CI passed.
+
+Do not mark production authorization true.
+
+============================================================
+PHASE 19 — STRICT EXECUTION RULES
+============================================================
+
+Work in controlled stages.
+
+For each stage:
+
+1. Inspect.
+2. Explain the proposed changes.
+3. Implement.
+4. Run relevant tests.
+5. Inspect the diff.
+6. Record evidence.
+7. Report limitations.
+8. Continue only when safe.
+
+Do not:
+- Delete the original repository.
+- Overwrite the original branch.
+- Force push.
+- Publish publicly.
+- Deploy Cloud Run.
+- Publish to Google Play.
+- Enable live payments.
+- Connect banking systems.
+- Issue production credentials.
+- Change device ownership.
+- Install software remotely.
+- Remove existing components.
+- Enable root privileges.
+- Claim unsupported operating-system capabilities.
+
+Require explicit human approval before any of these actions.
+
+============================================================
+PHASE 20 — FINAL ACCEPTANCE CRITERIA
+============================================================
+
+The rebuild is not complete until:
+
+[ ] Existing project preserved.
+[ ] Google AI Studio integration documented.
+[ ] Universal dashboard runs.
+[ ] Registry schema validated.
+[ ] Canonical component identities enforced.
+[ ] Platform adapters implemented.
+[ ] Android client compiles.
+[ ] Debug APK generated.
+[ ] APK SHA-256 recorded.
+[ ] Boot diagnostics tested.
+[ ] Notifications tested.
+[ ] QR replay tests pass.
+[ ] JOE integration boundaries tested.
+[ ] Kernel enforcement tests pass.
+[ ] Firefly cannot authorize.
+[ ] AI cannot authorize.
+[ ] Installation lifecycle tested.
+[ ] Update lifecycle tested.
+[ ] Rollback lifecycle tested.
+[ ] Uninstall lifecycle tested.
+[ ] Security tests run.
+[ ] Documentation complete.
+[ ] Evidence report generated.
+[ ] Remaining limitations disclosed.
+
+FINAL STATUS MUST BE ONE OF:
+
+SOURCE_PREPARED
+BUILD_FAILED
+BUILD_PASSED
+TESTS_PASSED
+INTEGRATION_PENDING
+VERIFICATION_PENDING
+PROVEN
+SEALED
+PRODUCTION_AUTHORIZED
+
+These states are not interchangeable.
+
+A successful debug build does not establish production
+readiness.
+
+A successful test suite does not establish production
+authorization.
+
+At completion, provide:
+
+1. Architecture summary.
+2. Changed file inventory.
+3. Implemented feature inventory.
+4. Unimplemented feature inventory.
+5. Test results.
+6. Build results.
+7. APK location and SHA-256, if actually produced.
+8. Git status and commit.
+9. Security findings.
+10. Outstanding decisions requiring human approval.
+
+BEGIN WITH PHASE 0.
+
+DO NOT SKIP INSPECTION.
+DO NOT CLAIM SUCCESS WITHOUT EVIDENCE.
+
+```
+
+## **3. Important build arrangement**
+
+The cleanest implementation is three coordinated deliverables:
+
+[File:Google AI Studio icon (May 2026).svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/kkr5YbbLnmakUiwKGDCQICDd1BYfRfRaKFPvthwH-tsItT7EGjTKHLE9acLAi8_zKYMR29x-MoRMSHlIJR2alDCm_65Tr8gWl6h8ScD_U1DSMPWBdxpatPA9IgBg3j5pCObvEwCq4sdodAzanu_aE9lMXOU8fOAFTkurdJecC6M?purpose=inline)
+
+**1. Universal control dashboard**
+
+Google AI Studio full-stack web application: registry, user interface, APIs, monitoring and management.
+
+[Jetpack Compose: A New Approach to Android UI Development | by Volodymyr Tarasov | Medium](https://images.openai.com/static-rsc-4/VWVQoC2B3z-PWBlmdcyL9EVj229wWWUB8k5LX3nitFipp4cSv88ChU0qAQE-nHzzUlrEEaszvX-4GDDGNeoVvOQdcpNB4DM10gfv--IghJnsL4F9xhruyT9FzwErXnGVGCaUC-HQCJpDMsyqmkeR4MSJxlUNoKoeHRaJvR7KkpQ?purpose=inline)
+
+**2. Native Android client**
+
+Kotlin and Jetpack Compose, with the Android-specific diagnostics, notification and device capabilities. Produces the debug APK.
+
+[GitHub Actions Training Online | GH-200 Exam Prep Course](https://images.openai.com/static-rsc-4/qUjZWZP1UqCfhmuU5qGsRCEDeBXCquR0KlDPseedQRrEwPAe_t_LEqlT0V4FZZc_ibXh8RdqTqJUWAkPF_3R2Ejx6T_yPXYlGm9t27pHmSnLRj3EbQalhgUZAMgRvFZh5cp44H0kgAIX8MQTWw4tcse2tFuZHIMq41Ts8XmWDf8?purpose=inline)
+
+**3. Build and evidence pipeline**
+
+GitHub Actions, automated tests, signed release-manifest verification, SHA-256 and downloadable artifacts.
+
+The platform adapters must be honest about what they can do. For example, an Android dashboard cannot silently install a Windows program on a remote computer; that requires an authenticated management agent on the target computer.
+
+## **4. Critical instruction for the Google AI Studio agent**
+
+After importing the repository, give its Build agent this additional instruction:
+
+```
+
+Do not create a new unrelated application.
+
+Inspect the imported SWI Universal Dashboard repository.
+Preserve its existing architecture and evidence.
+
+Build the universal dashboard frontend and backend
+as the central management interface.
+
+Keep the Android native client as a separate platform
+client with its own Gradle build and APK pipeline.
+
+Do not replace the existing Android project with a web
+wrapper.
+
+Do not invent connected integrations.
+
+Implement the component registry, typed API contracts,
+platform adapter interfaces, security boundaries,
+diagnostic screens and evidence reporting.
+
+Use mock data only in explicitly labelled development
+fixtures. Production screens must display NOT_CONNECTED,
+UNKNOWN or NOT_IMPLEMENTED when appropriate.
+
+Do not deploy, publish, create production credentials
+or connect external systems without explicit approval.
+
+First return the architecture and proposed file changes.
+Then implement in stages and run the tests.
+
+```
+
+**One important distinction:** Google AI Studio can now generate native Android applications as well as full-stack web applications, but the cross-platform management agents and privileged OS operations still require platform-specific implementations and testing.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://ai.google.dev\&sz=32)
+
+Google AI+2
+
+
+
+My recommendation is to make the registry and authority model the foundation, not the visual dashboard. That prevents SWI from becoming a collection of buttons that appear to control systems without actually possessing verified capabilities or permission.
+
+The first milestone should be a working dashboard, registry and Android debug APK—not a production-authorized universal installer.&#x20;

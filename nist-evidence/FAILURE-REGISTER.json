@@ -1,0 +1,41 @@
+{
+  "schema": "swi.failure-register.v1",
+  "generatedAtUtc": "2026-12-16T10:32:00Z",
+  "failuresAndBlockers": [
+    {
+      "failureId": "FAIL-REG-01",
+      "component": "Remote JOE Authority Server",
+      "state": "NOT_CONNECTED",
+      "summary": "No authenticated remote JOE authority server is connected to this Android client.",
+      "reviewerImpact": "All JOE approvals remain local session grants only; production authorization stays NO."
+    },
+    {
+      "failureId": "FAIL-REG-02",
+      "component": "External Sentinel Termux IPC",
+      "state": "NOT_OBSERVABLE",
+      "summary": "External Termux Sentinel daemon is NOT_CONNECTED from the sandboxed Android app.",
+      "reviewerImpact": "Sentinel checks cover local evidence manifests and local Android APIs only."
+    },
+    {
+      "failureId": "FAIL-REG-03",
+      "component": "ALITA OS Kernel / HSM Driver",
+      "state": "NOT_OBSERVABLE",
+      "summary": "AlitaHardwareProbe queries user-space AndroidKeyStore/Keyguard, while kernelDriver=NOT_CONNECTED.",
+      "reviewerImpact": "Cannot assert bootloader, kernel-space isolation, or external HSM enforcement."
+    },
+    {
+      "failureId": "FAIL-REG-04",
+      "component": "SM-A127F Physical CameraX, Proximity Sensor & Fingerprint Hardware",
+      "state": "NOT_TESTED",
+      "summary": "Robolectric host JVM cannot exercise physical Samsung SM-A127F back/front camera lenses, optical/IR proximity sensor, or fingerprint capacitive sensor.",
+      "reviewerImpact": "Physical APK installation and manual human verification on SM-A127F remain required before field use."
+    },
+    {
+      "failureId": "FAIL-REG-05",
+      "component": "Multi-OS Remote Agents (Windows, Linux, Kali, macOS, iOS) & Cloud AI Provider",
+      "state": "NOT_CONNECTED",
+      "summary": "Cross-platform capabilities have canonical registry descriptors only; no remote OS agents or cloud AI providers are connected.",
+      "reviewerImpact": "Overall framework review outcome MUST remain NOT_PROVEN."
+    }
+  ]
+}

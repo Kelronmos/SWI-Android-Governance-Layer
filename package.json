@@ -1,0 +1,17 @@
+{
+  "name": "swi-universal-dashboard-hostinger",
+  "version": "0.2.0",
+  "private": true,
+  "description": "SWI Universal Dashboard (org.swi.universal) package lock, APK rebuild tooling, ban registry, and Hostinger public_html WebCrypto APK installer.",
+  "license": "Proprietary",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "rebuild": "bash ./rebuild.sh",
+    "rebuild:win": "cmd /c rebuild.bat",
+    "verify:package": "node ./scripts/verify-apk-package.mjs",
+    "refresh:manifest": "node ./scripts/verify-apk-package.mjs --refresh",
+    "deploy:hostinger": "bash ./deploy-hostinger.sh"
+  }
+}

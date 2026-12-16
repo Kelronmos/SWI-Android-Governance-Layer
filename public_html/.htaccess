@@ -1,0 +1,46 @@
+# SWI Universal Hostinger Apache Configuration & Edge BAN Policy
+# Upload entire public_html/ folder contents to your Hostinger domain public_html/ root.
+
+Options -Indexes -MultiViews
+ServerSignature Off
+
+# Proper Android APK MIME Type so Android Chrome / Samsung Internet installs cleanly
+AddType application/vnd.android.package-archive .apk
+AddType application/json .json
+AddType text/plain .txt
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Force HTTPS on Hostinger
+    RewriteCond %{HTTPS} !=on
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # BAN: Block hidden dotfiles, keystores, backups, & source artifacts (allow .well-known)
+    RewriteRule ^(?!\.well-known/)(?:\.|.*(?:\.env|\.keystore|\.jks|\.base64|\.bak|\.sql|\.log|\.sh|\.bat)$) - [F,L,NC]
+
+    # BAN: Block known automated vulnerability scanners & exploit probes
+    RewriteCond %{HTTP_USER_AGENT} (sqlmap|nikto|nessus|acunetix|masscan|zgrab|dirbuster|gobuster|wpscan|hydra) [NC]
+    RewriteRule .* - [F,L]
+</IfModule>
+
+# BAN direct access to sensitive filenames if Apache fallback matches
+<FilesMatch "^(\.env.*|\.git.*|.*keystore.*|.*\.jks|.*\.sh|.*\.bat)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=()"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+
+    # Never cache manifest, ban-list, or checksums so browsers always verify latest state
+    <FilesMatch "(swi-apk-manifest\.json|ban-list\.json|SHA256SUMS\.txt)$">
+        Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    </FilesMatch>
+</IfModule>

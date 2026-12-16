@@ -1,0 +1,10 @@
+nist_control_id,standard_ref,swi_component,implementation_symbol,verification_state,evidence_summary
+"GV.OC-01 / AC-3","NIST CSF 2.0 + SP 800-53 r5.2.0","JOE + SWI Kernel","com.example.swi.core.JoeAuthorityEngine, SwiKernel","PASS","Scoped HUMAN_JOE grants isolate workflow/action/device/component and reject nonce replays and expiry"
+"AU-2 / AU-9","NIST SP 800-53 r5.2.0","Governance & Audit","com.example.swi.audit.AuditRepository, NistEvidenceFramework","PASS","Local JSON audit persistence across restarts + immutable SHA256SUMS manifest"
+"IA-2 / IA-5","NIST SP 800-53 r5.2.0","Human Proof + QR","FingerprintHumanVerifier, QrEnrolmentModule, QrCodeBitmapGenerator","PASS","3-factor human presence (SWI Nose + Proximity Touch + BiometricPrompt) + 5m single-use QR + 1200 DPI binding JPG"
+"SI-7 / SA-11","NIST SP 800-53 r5.2.0 + SSDF 1.1","Sentinel + CEK","SentinelVerifier, CekReconciliationReport","PASS","Read-only SHA-256 verification preserves tampered files without mutation; missing evidence stays UNKNOWN"
+"SC-12 / SC-28","NIST SP 800-53 r5.2.0","ALITA Hardware Probe","com.example.swi.security.AlitaHardwareProbe","PASS","Probes AndroidKeyStore/TEE posture on-device; OS kernel driver/HSM explicitly stays NOT_CONNECTED"
+"AC-6 / CM-7","NIST SP 800-53 r5.2.0","Firefly Local Router","com.example.swi.security.FireflyLocalRouter","PASS","Routes display cast, FileProvider share, and PrintHelper locally; FIREFLY_ROUTE != PERMISSION enforced"
+"GOVERN-1 / MEASURE-2","NIST AI RMF 1.0 + AI 600-1","JOE Assistant Governor","com.example.swi.security.JoeAssistantGovernor","PASS","Device Assistant ROLE_ASSISTANT/ACTION_ASSIST gated by HUMAN_JOE grants and AssistContent redaction"
+"DRAFT-GAP-2.0","NIST AI RMF 2.0 (9 Dec 2026 Draft)","Containment & Kill-Switch","AssistantGovernanceMode.QUARANTINED_BLOCK_ALL","NOT_TESTED","Tracked separately as draft gap assessment; not claimed as final compliance"
+"EXTERNAL-PROD-01","NIST SP 800-53A Rev. 5","Remote JOE Server & Multi-OS Agents","Remote JOE / Windows / Linux / macOS / iOS Agents","NOT_OBSERVABLE","Remote production endpoints and external Termux Sentinel IPC are NOT_CONNECTED and unobservable offline"

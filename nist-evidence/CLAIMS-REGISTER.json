@@ -1,0 +1,48 @@
+{
+  "schema": "swi.claims-register.v1",
+  "generatedAtUtc": "2026-12-16T10:32:00Z",
+  "overallIndependentOutcome": "NOT_PROVEN",
+  "governingPrinciple": "Evidence must establish the claim. A test passing must never automatically establish authorization, compliance or production readiness.",
+  "claims": [
+    {
+      "claimId": "CLAIM-01",
+      "claimStatement": "Startup diagnostics run bounded by WorkManager (4.7s target / 9.4s hard deadline), never auto-launch dashboard UI, and never grant execution authority.",
+      "reviewOutcome": "PROVEN",
+      "proofRequirements": "BootReceiver -> WorkManager test without nextStartedActivity + monotonic clock timeout test + SwiKernel refusal of BOOT_BROADCAST.",
+      "observedEvidence": "Verified in SwiAndroidBootAndUiTest (23/23 tests passing via ./gradlew :app:testDebugUnitTest).",
+      "limitations": "Runtime Samsung SM-A127F App Standby / background restrictions depend on live OEM OS settings."
+    },
+    {
+      "claimId": "CLAIM-02",
+      "claimStatement": "JOE + SWI Kernel enforce human identity, device, component, workflow, action, scope, expiry, revocation, and nonce replay isolation.",
+      "reviewOutcome": "PROVEN",
+      "proofRequirements": "Adversarial unit tests for nonce reuse, expired TTL, device mismatch, cross-workflow isolation, and Device Assistant bypass refusal.",
+      "observedEvidence": "Verified in SwiDomainAndSecurityTest and runtime NistEvidenceFramework reproducibility checks.",
+      "limitations": "Applies strictly to in-process local JOE policy evaluation; Remote JOE Server is NOT_CONNECTED."
+    },
+    {
+      "claimId": "CLAIM-03",
+      "claimStatement": "Local machine-binding 1200 DPI JPG encodes authentic JFIF 1200x1200 DPI metadata and single-use QR challenges reject concurrent replay.",
+      "reviewOutcome": "PROVEN",
+      "proofRequirements": "Binary JFIF APP0 DPI inspection (units=1, X=1200, Y=1200) and 8-thread concurrent QR redemption test yielding 1 acceptance.",
+      "observedEvidence": "Verified by QrCodeBitmapGenerator.readJpegDpi and QrEnrolmentModule concurrency test.",
+      "limitations": "BiometricPrompt, physical proximity IR sensor, and live CameraX lens hardware depend on physical device instrumentation."
+    },
+    {
+      "claimId": "CLAIM-04",
+      "claimStatement": "ALITA provides OS kernel / hardware HSM enforcement and remote multi-OS agents are production-ready.",
+      "reviewOutcome": "NOT_PROVEN",
+      "proofRequirements": "Hardware HSM attestation, live remote JOE server logs, connected external Sentinel Termux IPC, and remote OS agent telemetry.",
+      "observedEvidence": "AlitaHardwareProbe limits scope to AndroidKeyStore user-space inspection; kernelGuardStatus=NOT_CONNECTED; remote agents=NOT_CONNECTED.",
+      "limitations": "An unprivileged Android APK cannot hook the Linux kernel or claim remote host compliance offline."
+    },
+    {
+      "claimId": "CLAIM-05",
+      "claimStatement": "SWI Universal Dashboard holds formal NIST certification or production authorization.",
+      "reviewOutcome": "NOT_PROVEN",
+      "proofRequirements": "Independent accredited assessor review, connected remote governance infrastructure, and explicit signed authorization.",
+      "observedEvidence": "Prototype v0.2.0 reports productionAuthorization=false across UI, notifications, and NIST framework.",
+      "limitations": "TESTED != PROVEN != SEALED != PRODUCTION_AUTHORIZED."
+    }
+  ]
+}

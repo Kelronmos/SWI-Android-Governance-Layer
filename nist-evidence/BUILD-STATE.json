@@ -1,0 +1,24 @@
+{
+  "schema": "swi.build-state.v1",
+  "generatedAtUtc": "2026-12-16T10:32:00Z",
+  "applicationId": "org.swi.universal",
+  "namespace": "com.example",
+  "versionName": "0.2.0",
+  "versionCode": 2,
+  "targetHardware": "Samsung SM-A127F (Android 13, arm64-v8a)",
+  "compileSdk": 36,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "gradleVerification": {
+    "unitAndRobolectricCommand": "./gradlew :app:testDebugUnitTest",
+    "unitTestStatus": "PASSED",
+    "testsExecuted": 23,
+    "testsFailed": 0
+  },
+  "secretsAndPrivacyPosture": {
+    "embeddedGeminiApiKeyInBuildConfig": false,
+    "googleSignInOrFirebaseProvisioned": false,
+    "rootPrivilegesRequested": false
+  },
+  "productionAuthorization": "NO"
+}
